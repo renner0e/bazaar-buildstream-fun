@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-build-meta.git
   track: gnome-50
-  ref: 50.1-1-gc918b12e3970866717917090396b416b15f45fd0
+  ref: 50.1-33-g205018fdd6da10ae738e2027550dde87f6e71785
 
 config:
   overrides:

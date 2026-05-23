@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:bazaar-org/bazaar.git
   track: 'main'
-  ref: v0.7.15-14-g8e6aa718e8b4773ef0f5c6e87cb6218d4c4a905a
+  ref: v0.8.1-1-gb623106edb1309487440adb23cbd93eb8818f60b
 
 build-depends:
 - freedesktop-sdk.bst:components/python3-babel.bst
@@ -17,6 +17,7 @@ depends:
 - gnome-build-meta.bst:core-deps/malcontent.bst
 - gnome-build-meta.bst:sdk/gtk.bst
 - gnome-build-meta.bst:sdk/libadwaita.bst
+- gnome-build-meta.bst:sdk/gtksourceview.bst
 - gnome-build-meta.bst:sdk/libdex.bst
 - gnome-build-meta.bst:sdk/libglycin-gtk4.bst
 - gnome-build-meta.bst:sdk/webkitgtk-6.0.bst
