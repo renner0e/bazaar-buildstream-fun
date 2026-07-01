@@ -3,10 +3,8 @@ kind: junction
 sources:
 - kind: git_repo
   url: gitlab:freedesktop-sdk/freedesktop-sdk.git
-  track: freedesktop-sdk-25.08*
-  ref: freedesktop-sdk-25.08.11-0-g30517eb37d146e6dcfa1b0e9337ff835e3473ee5
-- kind: patch_queue
-  path: patches/freedesktop-sdk
+  track: master
+  ref: freedesktop-sdk-25.08rc.3-2175-gc8611813aa676a0ac84da2b0145b288c0ebc3c2c
 
 config:
   options:
@@ -55,10 +53,7 @@ config:
     # not the Flatpak runtime, as its easy to bundle when needed.
     components/zenity.bst: gnome-build-meta.bst:void/zenity.bst
 
-    components/systemd-base.bst: gnome-build-meta.bst:core-deps/systemd-base.bst
     components/systemd.bst: gnome-build-meta.bst:core-deps/systemd.bst
     components/systemd-ukify.bst: gnome-build-meta.bst:core-deps/systemd-ukify.bst
     components/systemd-libs.bst: gnome-build-meta.bst:core-deps/systemd-libs.bst
-
-    components/geoclue-base.bst: gnome-build-meta.bst:gnomeos-deps/geoclue-base.bst
 

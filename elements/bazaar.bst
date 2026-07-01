@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:bazaar-org/bazaar.git
   track: 'main'
-  ref: v0.8.1-1-gb623106edb1309487440adb23cbd93eb8818f60b
+  ref: v0.8.3-88-g75cdd21fb0ad4df872261801aad60813730cbd2c
 
 build-depends:
 - freedesktop-sdk.bst:components/python3-babel.bst

@@ -3,8 +3,10 @@ kind: junction
 sources:
 - kind: git_repo
   url: gnome:gnome-build-meta.git
-  track: gnome-50
-  ref: 50.1-33-g205018fdd6da10ae738e2027550dde87f6e71785
+  track: master
+  ref: 49-branchpoint-762-g1929173348bfbc61d7231993c5862ea8f9f9d869
+- kind: patch_queue
+  path: patches/gnome-build-meta
 
 config:
   overrides:
